@@ -7,3 +7,5 @@ The addon is set to use local ffxi_path = [[C:\Program Files (x86)\PlayOnline\Sq
 If your installation is in another location, change it in the lua to your location.
 
 Just load the addon in game, and it just works any time you target something.
+
+I created this just in case I have missed any NPCs in my character creator project, a very easy way to indetify and fix them.
