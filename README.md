@@ -8,4 +8,4 @@ If your installation is in another location, change it in the lua to your locati
 
 Just load the addon in game, and it just works any time you target something.
 
-I created this just in case I have missed any NPCs in my character creator project, a very easy way to indetify and fix them.
+I created this just in case I have missed any NPCs in my character creator project, a very easy way to identify and fix them if I come across them in game.
